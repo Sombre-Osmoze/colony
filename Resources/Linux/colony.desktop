@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Colony
+Comment=Colony Mesh Network
+Exec=colony-gtk
+Icon=network-vpn
+Terminal=false
+Type=Application
+Categories=Network;System;
+Keywords=vpn;mesh;wireguard;network;
+StartupNotify=false
+X-GNOME-Autostart-enabled=true

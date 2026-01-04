@@ -1,0 +1,46 @@
+.DS_Store
+/.build
+/Packages
+xcuserdata/
+DerivedData/
+.swiftpm/configuration/registries.json
+.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata
+.netrc
+
+# IDE
+.idea/
+*.xcodeproj/
+*.xcworkspace/
+.vscode/
+
+# Build artifacts
+*.o
+*.a
+*.dylib
+*.so
+
+# Config files with secrets
+.env
+*.local.json
+config.local.json
+
+# Runtime files
+/run/
+*.sock
+*.pid
+
+# Keys (never commit)
+*.key
+*.pem
+private_key*
+
+# Logs
+*.log
+logs/
+
+# Docker volumes
+postgres_data/
+
+# OpenCode local state (keep .opencode/agents.md)
+.opencode/*
+!.opencode/agents.md
